@@ -7,13 +7,13 @@ import java.util.Scanner;
 
 public class Singleton {
     public static void main(String[] args) {
-        Logger logger = Logger.getInstance(); // Access Singleton #1
+        Logger logger = Logger.getInstance(); 
         LoginSystem loginSystem = new LoginSystem();
         
         System.out.println("===== SINGLETON (Logger) DEMO =====");
         
-        // Ensure both the LoginSystem and the main method are using the SAME Logger instance
-        // This is proven by the logger initialization message only appearing once (in Logger.java)
+        
+        
         
         Scanner sc = new Scanner(System.in);
         String username, password;
@@ -26,7 +26,7 @@ public class Singleton {
             
             loginSystem.login(username, password);
             
-            // Example of using the Singleton directly from the client code
+            
             logger.info("Main application loop finished processing login.");
             
         } catch (Exception e) {

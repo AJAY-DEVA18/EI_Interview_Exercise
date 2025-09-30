@@ -10,10 +10,9 @@ public class EmailNotification implements NotificationStrategy {
     public void notifyUser(String userName, String videoTitle) throws Exception {
         if (userName == null || userName.isEmpty()) {
             logger.error("Invalid user for Email notification.");
-            throw new Exception("Invalid user for Email notification"); // Validation/Exception Handling
+            throw new Exception("Invalid user for Email notification"); 
         }
         System.out.println("[Email] sent to " + userName + ": " + videoTitle);
         logger.info("Email notification successful for " + userName);
     }
 }
-// Create similar files for SMSNotification.java and PushNotification.java

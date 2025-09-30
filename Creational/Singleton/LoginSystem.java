@@ -5,11 +5,11 @@ package Creational.Singleton;
 import Shared.Logger.Logger;
 import java.util.HashMap;
 import java.util.Map;
- // Imports the Singleton
+ 
 
 public class LoginSystem {
     private Map<String, String> users = new HashMap<>();
-    // Access the Singleton instance
+    
     private Logger logger = Logger.getInstance(); 
 
     public LoginSystem() {
@@ -19,7 +19,7 @@ public class LoginSystem {
     }
 
     public void login(String username, String password) {
-        // Defensive Programming and Validation
+        
         if (username == null || username.isEmpty() || password == null || password.isEmpty()) {
             System.out.println("Login failed: Credentials cannot be empty.");
             logger.warn("Failed login attempt with empty credentials.");
